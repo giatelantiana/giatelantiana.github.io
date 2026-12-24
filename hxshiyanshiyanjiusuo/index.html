@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hx实验室研究所_前沿材料研发实验室_创新检测平台</title>
+<meta name="description" content="hx实验室研究所是专注前沿材料、生物检测与智能传感的独立研发平台，提供分析检测、定制研发与中试放大服务，开放实验室共建。">
+<meta name="keywords" content="hx实验室研究所,前沿材料,生物检测,智能传感,分析检测,实验室共建">
+<meta name="author" content="hx实验室研究所">
+<meta property="og:type" content="website">
+<meta property="og:title" content="hx实验室研究所_前沿材料研发实验室_创新检测平台">
+<meta property="og:description" content="hx实验室研究所是专注前沿材料、生物检测与智能传感的独立研发平台，提供分析检测、定制研发与中试放大服务。">
+<meta property="og:site_name" content="hx实验室研究所">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --c-primary:#1b5e8a;
+    --c-primary-2:#2f7fb5;
+    --c-accent:#e0742c;
+    --c-accent-2:#c25a17;
+    --c-bg:#f3f6f8;
+    --c-surface:#ffffff;
+    --c-surface-2:#e9eff4;
+    --c-text:#1d2a33;
+    --c-text-2:#516470;
+    --c-line:#d3dde4;
+    --c-ok:#1e8b62;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(27,94,138,.10);
+    --shadow-lg:0 16px 44px rgba(27,94,138,.16);
+    --max:1200px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--c-text);
+    background:var(--c-bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--c-primary);text-decoration:none;transition:color .25s}
+  a:hover{color:var(--c-accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 5vw}
+  section{padding:clamp(48px,7vw,88px) 0}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+  h1{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800}
+  h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800}
+  h3{font-size:clamp(1.05rem,1.9vw,1.25rem);font-weight:700}
+  p{margin:0 0 1em;color:var(--c-text-2)}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+    color:var(--c-accent);text-transform:uppercase;margin-bottom:.9em;
+  }
+  .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--c-text-2)}
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(160%) blur(10px);
+    border-bottom:1px solid var(--c-line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.14rem;color:var(--c-text);letter-spacing:.5px}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));
+    color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(27,94,138,.3);
+  }
+  .logo .mark span{letter-spacing:.5px}
+  .nav-toggle{
+    display:none;border:1px solid var(--c-line);background:#fff;border-radius:10px;
+    width:44px;height:44px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--c-text);border-radius:2px;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;align-items:center}
+  nav.main a{
+    display:block;padding:.5rem .85rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--c-text)
+  }
+  nav.main a:hover{background:var(--c-surface-2);color:var(--c-primary)}
+  .nav-cta{
+    background:linear-gradient(135deg,var(--c-accent),var(--c-accent-2));color:#fff!important;
+    padding:.62rem 1.15rem!important;border-radius:10px;font-weight:700;
+    box-shadow:0 8px 18px rgba(224,116,44,.28);
+  }
+  .nav-cta:hover{filter:brightness(1.07)}
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 82% -8%,rgba(47,127,181,.20),transparent 60%),
+      radial-gradient(760px 420px at 4% 10%,rgba(224,116,44,.14),transparent 62%),
+      linear-gradient(180deg,#eef4f8 0%,var(--c-bg) 100%);
+    padding:clamp(52px,8vw,104px) 0 clamp(46px,6vw,78px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+  .hero h1 span.accent{color:var(--c-primary)}
+  .hero .lead{max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.4rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border:none;border-radius:11px;
+    padding:.82rem 1.5rem;font-size:.96rem;font-weight:700;transition:transform .2s,box-shadow .2s,filter .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));color:#fff;box-shadow:0 10px 24px rgba(27,94,138,.28)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(27,94,138,.34);filter:brightness(1.06)}
+  .btn-ghost{background:#fff;color:var(--c-primary);border:1.5px solid var(--c-line)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:var(--c-primary-2);box-shadow:var(--shadow)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+  .stat{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--c-primary);line-height:1.2}
+  .stat small{color:var(--c-text-2);font-size:.82rem}
+  .hero-media{position:relative}
+  .hero-media figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7)}
+  .hero-media figure img{aspect-ratio:4/3;object-fit:cover}
+  .hero-media figcaption{
+    position:absolute;left:18px;bottom:18px;right:18px;
+    background:rgba(255,255,255,.94);border-radius:12px;padding:.75rem 1rem;
+    font-size:.85rem;color:var(--c-text-2);box-shadow:var(--shadow);
+  }
+  /* ---------- Section head ---------- */
+  .sec-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  /* ---------- Cards ---------- */
+  .grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+  .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card{
+    background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+    padding:clamp(1.2rem,2.2vw,1.7rem);box-shadow:var(--shadow);
+    transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bcd0dc}
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--c-surface-2);color:var(--c-primary);font-weight:800;font-size:1.05rem;margin-bottom:1rem;
+  }
+  .card h3{margin-bottom:.4rem}
+  .card p{font-size:.93rem;margin-bottom:0}
+  /* ---------- Filter / service ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1.5px solid var(--c-line);background:#fff;color:var(--c-text-2);
+    border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;font-weight:600;transition:.22s;
+  }
+  .chip:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+  .chip[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary);color:#fff;box-shadow:0 6px 16px rgba(27,94,138,.26)}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+  .search-box input{
+    border:1.5px solid var(--c-line);border-radius:10px;padding:.55rem .9rem;font-size:.9rem;
+    min-width:190px;background:#fff;color:var(--c-text);
+  }
+  .search-box input::placeholder{color:#93a5b0}
+  .search-box button{border:none;border-radius:10px;padding:.55rem 1.1rem;background:var(--c-primary);color:#fff;font-weight:700;font-size:.9rem}
+  .search-box button:hover{background:var(--c-primary-2)}
+  .result-note{font-size:.86rem;color:var(--c-text-2);margin:-.6rem 0 1.2rem;min-height:1.4em}
+  .service-card{display:flex;flex-direction:column;height:100%}
+  .service-card .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    background:#e6f0f7;color:var(--c-primary);border-radius:8px;padding:.22rem .6rem;margin-bottom:.7rem;
+  }
+  .service-card ul{margin:.7rem 0 0;padding-left:1.1rem;color:var(--c-text-2);font-size:.88rem}
+  .service-card li{margin-bottom:.25rem}
+  .service-card .meta{margin-top:auto;padding-top:1rem;font-size:.82rem;color:#7a8e9b;border-top:1px dashed var(--c-line)}
+  .is-hidden{display:none!important}
+  /* ---------- Timeline ---------- */
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .timeline li{
+    position:relative;padding:0 0 1.6rem 2.2rem;border-left:2px solid var(--c-line);
+  }
+  .timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+  .timeline li::before{
+    content:"";position:absolute;left:-8px;top:.45rem;width:14px;height:14px;border-radius:50%;
+    background:#fff;border:3px solid var(--c-primary-2);box-shadow:0 0 0 4px rgba(47,127,181,.14);
+  }
+  .timeline time{font-size:.82rem;font-weight:800;color:var(--c-accent);letter-spacing:.04em}
+  .timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem}
+  .timeline p{font-size:.9rem;margin:0}
+  /* ---------- Media block ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center}
+  .split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+  .split figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s ease}
+  .split figure:hover img{transform:scale(1.04)}
+  .checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+  .checklist li{display:flex;gap:.65rem;font-size:.94rem;color:var(--c-text-2)}
+  .checklist li::before{content:"✓";color:var(--c-ok);font-weight:800;flex:0 0 auto}
+  /* ---------- Engagement ---------- */
+  .engage{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .engage button{
+    display:inline-flex;align-items:center;gap:.45rem;border:1.5px solid var(--c-line);
+    background:#fff;color:var(--c-text-2);border-radius:999px;padding:.5rem 1.05rem;font-size:.88rem;font-weight:600;transition:.22s;
+  }
+  .engage button:hover{border-color:var(--c-primary-2);color:var(--c-primary);transform:translateY(-1px)}
+  .engage button[data-active="true"]{background:#eaf4ec;border-color:#9ecdb0;color:var(--c-ok)}
+  .engage button[data-active="true"].fav{background:#fdf0e6;border-color:#eab389;color:var(--c-accent-2)}
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.75rem}
+  .faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;transition:box-shadow .25s}
+  .faq-item:hover{box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+    font-size:.98rem;font-weight:700;color:var(--c-text);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:var(--c-surface-2);color:var(--c-primary);display:grid;place-items:center;font-weight:800;transition:.25s}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--c-primary);color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+  .faq-a p{font-size:.9rem;padding-bottom:1rem;margin:0}
+  .faq-a.open{max-height:320px}
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:linear-gradient(135deg,#164d72,#2f7fb5);
+    color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+    box-shadow:var(--shadow-lg);
+  }
+  .cta-band h2{color:#fff}
+  .cta-band p{color:rgba(255,255,255,.88);max-width:44em;margin:0 auto 1.4rem}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+  .cta-band .btn-primary{background:#fff;color:var(--c-primary);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  /* ---------- Footer ---------- */
+  footer.site{background:#123a55;color:#cfe0eb;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+  footer.site a{color:#cfe0eb}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+  footer p{color:#a9c3d4;font-size:.88rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9db9cb}
+  /* ---------- Toast & Top ---------- */
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);z-index:200;
+    background:#123a55;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:18px;z-index:150;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--c-primary);color:#fff;font-size:1.1rem;font-weight:800;
+    box-shadow:0 10px 24px rgba(27,94,138,.34);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--c-primary-2)}
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--c-line);
+      box-shadow:var(--shadow-lg);display:none;padding:.6rem 5vw 1rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem}
+    nav.main a{padding:.7rem .8rem}
+    .nav-cta{text-align:center}
+    .hero-grid,.split{grid-template-columns:1fr}
+    .hero-media{order:-1}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:1fr 1fr}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{flex:1 1 auto}
+  }
+  @media (max-width:480px){
+    body{font-size:15.5px}
+    .stat{padding:.8rem}
+    .hero-stats{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="hx实验室研究所首页">
+      <span class="mark" aria-hidden="true"><span>HX</span></span>
+      hx实验室研究所
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">机构概览</a></li>
+        <li><a href="#services">研发服务</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#platform">实验平台</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约检测</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="hx实验室研究所介绍">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">前沿材料 · 生物检测 · 智能传感</span>
+        <h1>hx实验室研究所：把<span class="accent">严谨实验</span>变成可用的技术答案</h1>
+        <p class="lead">hx实验室研究所是一所聚焦前沿材料、生物检测与智能传感方向的独立研发平台。我们以分析检测、定制研发和中试放大三条主线，为高校实验室、初创团队与制造企业提供从方案设计到数据交付的完整支持，实验室全年对外开放共建。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看研发服务 →</a>
+          <a class="btn btn-ghost" href="#platform">了解实验平台</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>9 年</b><small>连续运营的开放实验平台</small></div>
+          <div class="stat"><b>46 项</b><small>检测与表征方法标准流程</small></div>
+          <div class="stat"><b>3200+</b><small>累计交付的分析报告</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=70" alt="hx实验室研究所人员在洁净实验台前进行样品前处理与配液操作" width="1200" height="900" loading="eager">
+          <figcaption>hx实验室研究所 · 样品前处理工位，日均受理样品 120 份</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-label="机构概览">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About · 机构概览</span>
+        <h2>一支以数据可信为前提的研究所</h2>
+        <p class="lead">hx实验室研究所成立于 2017 年，主楼占地约 4,800 平方米，设有材料表征、生物检测、传感工艺与中试放大四个中心。我们不追求规模上的堆砌，而是坚持每一份报告都可追溯、每一次实验都可复现。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>可追溯的数据链</h3>
+          <p>所有仪器原始数据、操作记录与环境参数统一归档，样本编号贯穿受理、制备、检测、复核四个环节，交付报告附带完整溯源索引。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>跨方向的项目组</h3>
+          <p>材料、生物与电子三个方向常驻研究人员 58 人，按项目组建临时小组，避免单一学科视角带来的判断盲区。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>从小样到中试</h3>
+          <p>同一实验体系可以在 0.5 千克级小样与 20 千克级中试之间无缝切换，帮助技术方案提前暴露工程化环节的问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="background:var(--c-surface-2)" aria-label="研发服务">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services · 研发服务</span>
+        <h2>按需组合的实验与研发能力</h2>
+        <p class="lead">hx实验室研究所的服务以“可拆分、可组合”为原则。你可以只买一次分析检测，也可以把整个技术验证阶段交给项目组，按里程碑付费。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="检测" aria-pressed="false">分析检测</button>
+        <button class="chip" data-tag="研发" aria-pressed="false">定制研发</button>
+        <button class="chip" data-tag="中试" aria-pressed="false">中试放大</button>
+        <button class="chip" data-tag="共建" aria-pressed="false">实验室共建</button>
+        <div class="search-box">
+          <label for="svcSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索研发服务</label>
+          <input id="svcSearch" type="search" placeholder="搜索服务，如 扫描电镜、稳定性" autocomplete="off">
+          <button type="button" id="svcSearchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">共 6 项服务，当前显示全部。</p>
+
+      <div class="grid grid-3" id="svcGrid">
+        <article class="card service-card" data-tag="检测" data-key="分析检测 材料表征 扫描电镜 成分 报告">
+          <span class="tag">分析检测</span>
+          <h3>材料表征与成分分析</h3>
+          <p>覆盖微观形貌、元素组成与晶相结构三个层面，适合新材料研发中的配方比对与失效追溯。</p>
+          <ul>
+            <li>扫描电镜与能谱联合分析</li>
+            <li>X 射线衍射、红外与拉曼光谱</li>
+            <li>粒度、比表面积与孔隙结构测试</li>
+          </ul>
+          <p class="meta">周期 3–7 个工作日 · 报告含原始谱图</p>
+        </article>
+
+        <article class="card service-card" data-tag="检测" data-key="生物检测 微生物 细胞 免疫 稳定性">
+          <span class="tag">分析检测</span>
+          <h3>生物样本与微生物检测</h3>
+          <p>面向医疗器械、耗材与生物制剂，提供洁净度、微生物限度与细胞毒性等常规及定制检测。</p>
+          <ul>
+            <li>微生物限度与无菌检查</li>
+            <li>细胞活性与体外毒性评价</li>
+            <li>加速稳定性与货架期推算</li>
+          </ul>
+          <p class="meta">周期 5–10 个工作日 · 可加急</p>
+        </article>
+
+        <article class="card service-card" data-tag="研发" data-key="定制研发 配方 工艺 智能传感 优化">
+          <span class="tag">定制研发</span>
+          <h3>配方与工艺定制开发</h3>
+          <p>由项目组与客户共同定义技术指标，围绕配方筛选、工艺参数与一致性验证展开阶段式攻关。</p>
+          <ul>
+            <li>配方设计与正交实验排布</li>
+            <li>涂布、固化、封装工艺参数优化</li>
+            <li>批次一致性验证与偏差分析</li>
+          </ul>
+          <p class="meta">按里程碑交付 · 支持联合署名</p>
+        </article>
+
+        <article class="card service-card" data-tag="研发" data-key="智能传感 器件 标定 算法 响应">
+          <span class="tag">定制研发</span>
+          <h3>智能传感器件验证</h3>
+          <p>针对柔性传感与气敏器件，完成响应特性、循环寿命与温漂标定的完整验证链路。</p>
+          <ul>
+            <li>灵敏度与响应时间标定</li>
+            <li>温湿度交叉干扰测试</li>
+            <li>数据采集与特征提取建议</li>
+          </ul>
+          <p class="meta">周期 4–8 周 · 提供标定曲线</p>
+        </article>
+
+        <article class="card service-card" data-tag="中试" data-key="中试 放大 公斤级 工艺 工程化">
+          <span class="tag">中试放大</span>
+          <h3>公斤级中试放大</h3>
+          <p>把小试阶段验证过的配方推进到 0.5–20 千克规模，暴露传热、混合与批次均一性问题。</p>
+          <ul>
+            <li>放大工艺路线评估</li>
+            <li>设备适配与关键参数锁定</li>
+            <li>批次记录与工艺文件成型</li>
+          </ul>
+          <p class="meta">按批次结算 · 可现场跟线</p>
+        </article>
+
+        <article class="card service-card" data-tag="共建" data-key="实验室共建 开放 工位 仪器 共享">
+          <span class="tag">实验室共建</span>
+          <h3>开放实验室共建计划</h3>
+          <p>为高校课题组与初创团队提供仪器工位、试剂耗材与驻场技术支持的共享式合作方案。</p>
+          <ul>
+            <li>按月或按季度租用工位</li>
+            <li>指定仪器优先排期</li>
+            <li>驻场工程师操作指导</li>
+          </ul>
+          <p class="meta">名额有限 · 每季度开放申请</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-label="动态资讯">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News · 动态资讯</span>
+        <h2>hx实验室研究所的近期动态</h2>
+        <p class="lead">平台进展、方法更新与共建招募信息，会持续在这里同步。每一则动态都对应着实验室内部的一次能力升级。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>第四季度共建评审完成，新增 6 个课题组入驻</h3>
+          <p>本轮共建计划共收到 31 份申请，材料表征与生物检测方向名额全部释放。新入驻团队已在传感工艺中心完成设备培训，预计明年一月起进入正式实验排期。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>开放实验室升级全自动样品前处理线</h3>
+          <p>新版前处理线将固体样品研磨、称量与稀释环节串联，单批次处理时间缩短约 40%，交叉污染风险同步下降。hx实验室研究所的检测受理上限从每日 90 份提升至 120 份。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-22">2026 年 9 月 22 日</time>
+          <h3>智能传感验证方法集完成第二轮修订</h3>
+          <p>修订集中在温漂与长期漂移测试部分，明确了两类典型器件的循环寿命判定规则，并补充了数据导出模板。客户可直接按新模板提交样品参数。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-14">2026 年 7 月 14 日</time>
+          <h3>与两家制造企业签署中试联合开发协议</h3>
+          <p>合作聚焦功能性涂层材料，由 hx实验室研究所负责小试验证与工艺文件成型，企业方提供产线条件，双方共同承担放大阶段的成本与风险。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Platform -->
+  <section id="platform" style="background:var(--c-surface-2)" aria-label="实验平台">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=1200&q=70" alt="hx实验室研究所的材料表征中心，实验人员在显微分析设备旁记录测试数据" width="1200" height="825" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Platform · 实验平台</span>
+        <h2>仪器不是摆设，是流程的一部分</h2>
+        <p>hx实验室研究所的四个中心按流程接力排布，样品从受理台进入后，会按预设路径流向对应的表征、检测或工艺工位，减少往返等待与人为搬运造成的偏差。</p>
+        <ul class="checklist">
+          <li>材料表征中心：扫描电镜、衍射、光谱与物理性能测试</li>
+          <li>生物检测中心：洁净操作区、微生物培养与细胞评价</li>
+          <li>传感工艺中心：涂布、封装与电学性能标定工位</li>
+          <li>中试放大中心：公斤级反应釜、混合与干燥单元</li>
+        </ul>
+        <div class="engage" aria-label="互动区">
+          <button type="button" id="likeBtn" data-active="false" aria-pressed="false">♡ 有用 <span id="likeCount">412</span></button>
+          <button type="button" id="favBtn" class="fav" data-active="false" aria-pressed="false">☆ 收藏</button>
+          <button type="button" id="copyBtn">⧉ 复制链接</button>
+          <button type="button" id="shareBtn">↗ 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-label="常见问题">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="eyebrow">FAQ · 常见问题</span>
+        <h2>合作前你可能会问的问题</h2>
+        <p class="lead">关于送样、周期、数据归属与共建条件，以下回答基于 hx实验室研究所现行规则整理。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq1">
+            <span>送样有最小数量要求吗？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq1">
+            <p>多数检测项目的最低送样量为单次测试用量的 3 倍，用于平行样与复测保留。中试类项目按批次评估，不设固定下限，但需要提前确认物料形态与储存条件。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+            <span>检测数据的归属如何界定？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq2">
+            <p>原始数据与报告归委托方所有，hx实验室研究所仅保留内部归档副本用于质量追溯，未经书面同意不会用于对外发表或第三方共享。联合署名项目按协议约定处理。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+            <span>加急服务的边界在哪里？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq3">
+            <p>需要长周期培养或稳定性的项目无法压缩时间，其余项目可在原周期基础上缩短约 40%，并安排指定工程师跟单。加急排期需提前三个工作日确认仪器与工位空闲情况。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+            <span>开放实验室共建需要什么条件？</span><span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a" id="faq4">
+            <p>申请方需提供研究方向说明与预计使用频次，并接受一次设备安全培训。优先支持有明确阶段性目标的高校课题组与早期技术团队，原则上一个方向同期合作团队不超过两家以避免排期冲突。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-label="预约检测与合作">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把样品交给 hx实验室研究所，让结论有据可依</h2>
+        <p>无论是一次简单的成分比对，还是一个需要走完小试与中试的完整技术验证，都可以先通过预约登记说明需求，我们会安排对应方向的工程师在两个工作日内回应。</p>
+        <div class="hero-actions" style="justify-content:center;margin-bottom:0">
+          <a class="btn btn-primary" href="#services">预约检测</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>hx实验室研究所</h4>
+        <p>前沿材料、生物检测与智能传感方向的独立研发平台，坚持数据可追溯、实验可复现，面向高校与企业开放共享实验资源。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">机构概览</a></li>
+          <li><a href="#services">研发服务</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#platform">实验平台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#services">材料表征与成分分析</a></li>
+          <li><a href="#services">生物样本与微生物检测</a></li>
+          <li><a href="#services">配方与工艺定制开发</a></li>
+          <li><a href="#services">公斤级中试放大</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>受理台：08:30 – 18:00（工作日）</li>
+          <li>邮箱：hello@hxlab-research.cn</li>
+          <li>地址：高新区科创一路 18 号研发楼</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 hx实验室研究所 保留所有权利</span>
+      <span>内容更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 服务筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('svcGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.service-card'));
+  var input = document.getElementById('svcSearch');
+  var note = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === '全部') || card.getAttribute('data-tag') === currentTag;
+      var text = (card.textContent + ' ' + card.getAttribute('data-key')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    var label = currentTag === '全部' ? '全部' : currentTag;
+    if(kw){
+      note.textContent = '关键词“' + input.value.trim() + '”与“' + label + '”条件下，共匹配 ' + visible + ' 项服务。';
+    }else{
+      note.textContent = '共 ' + cards.length + ' 项服务，当前显示 ' + visible + ' 项（' + label + '）。';
+    }
+    if(visible === 0){
+      note.textContent = '未找到匹配的服务，可尝试“检测”“中试”“传感”等关键词。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('svcSearchBtn').addEventListener('click', applyFilter);
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.getAttribute('data-active') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(active){
+      likeBtn.setAttribute('data-active','false');
+      likeBtn.setAttribute('aria-pressed','false');
+      likeCount.textContent = n - 1;
+      showToast('已取消点赞');
+    }else{
+      likeBtn.setAttribute('data-active','true');
+      likeBtn.setAttribute('aria-pressed','true');
+      likeCount.textContent = n + 1;
+      showToast('感谢你的认可，已记录');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.getAttribute('data-active') === 'true';
+    if(active){
+      favBtn.setAttribute('data-active','false');
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.innerHTML = '☆ 收藏';
+      showToast('已取消收藏');
+    }else{
+      favBtn.setAttribute('data-active','true');
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.innerHTML = '★ 已收藏';
+      showToast('已收藏本页，方便下次查看');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'hx实验室研究所', text:'前沿材料、生物检测与智能传感方向的开放研发平台', url:window.location.href})
+        .then(function(){ showToast('分享已发送'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('可将当前链接发送给同事，一起查看服务详情');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        var p = document.getElementById(b.getAttribute('aria-controls'));
+        if(p){ p.classList.remove('open'); }
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  window.showToast = showToast;
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "hx实验室研究所",
+      "description": "hx实验室研究所是聚焦前沿材料、生物检测与智能传感方向的独立研发平台，提供分析检测、定制研发与中试放大服务。",
+      "email": "hello@hxlab-research.cn",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "高新区科创一路 18 号研发楼",
+        "addressCountry": "CN"
+      },
+      "foundingDate": "2017",
+      "knowsAbout": ["前沿材料", "生物检测", "智能传感", "分析检测", "中试放大"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "hx实验室研究所",
+      "url": "#",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#organization"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "送样有最小数量要求吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "多数检测项目的最低送样量为单次测试用量的 3 倍，用于平行样与复测保留；中试类项目按批次评估。"}
+        },
+        {
+          "@type": "Question",
+          "name": "检测数据的归属如何界定？",
+          "acceptedAnswer": {"@type": "Answer", "text": "原始数据与报告归委托方所有，hx实验室研究所仅保留内部归档副本用于质量追溯。"}
+        },
+        {
+          "@type": "Question",
+          "name": "加急服务的边界在哪里？",
+          "acceptedAnswer": {"@type": "Answer", "text": "需要长周期培养或稳定性的项目无法压缩时间，其余项目可在原周期基础上缩短约 40%。"}
+        },
+        {
+          "@type": "Question",
+          "name": "开放实验室共建需要什么条件？",
+          "acceptedAnswer": {"@type": "Answer", "text": "申请方需提供研究方向说明与预计使用频次，并接受一次设备安全培训。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
