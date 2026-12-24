@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>插边短剧_竖屏小剧场推荐_短剧剧情解析</title>
+<meta name="description" content="插边短剧是专注竖屏小剧场的内容平台，提供短剧剧情解析、热门推荐、类型筛选与最新动态，帮你看懂每一部短小精悍的短剧。">
+<meta name="keywords" content="插边短剧,竖屏小剧场,短剧剧情解析,短剧推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b3df5;
+  --primary-dark:#3f27c4;
+  --accent:#ff6b5e;
+  --ink:#1b1a2e;
+  --ink-soft:#4a4861;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --line:#e3e0f2;
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,245,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.85rem 0;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--primary-dark);border-bottom-color:var(--primary);}
+
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:#ebe7ff;color:var(--primary-dark);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;}
+h1 em{font-style:normal;color:var(--primary);}
+.hero p{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28);}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 20px 45px rgba(27,26,46,.16);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+
+/* section base */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-soft);margin:0;max-width:46rem;font-size:.98rem;}
+.kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center;
+}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .5rem .34rem .95rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:11rem;color:var(--ink);
+}
+.search-box button{
+  background:var(--primary);color:#fff;border:none;border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;font-weight:700;
+}
+
+/* cards grid */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(27,26,46,.13);border-color:#cfc8f5;}
+.card:focus-within{box-shadow:0 18px 36px rgba(27,26,46,.13);}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,26,46,.78);
+  color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;font-size:.8rem;
+  color:var(--ink-soft);margin-top:.3rem;
+}
+.like-btn{
+  background:#f2effe;border:none;border-radius:999px;padding:.26rem .7rem;
+  font-size:.8rem;font-weight:700;color:var(--primary-dark);display:flex;
+  align-items:center;gap:.3rem;transition:background .18s,transform .18s;
+}
+.like-btn:hover{background:#e4ddff;transform:scale(1.05);}
+.like-btn.liked{background:var(--accent);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* about / features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#cfc8f5;}
+.feature h3{margin:.6rem 0 .5rem;font-size:1.1rem;}
+.feature p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.feature .num{
+  width:2.4rem;height:2.4rem;border-radius:12px;display:flex;align-items:center;
+  justify-content:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--primary),#8b7bff);
+}
+
+/* article split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:20px;aspect-ratio:16/11;object-fit:cover;box-shadow:0 16px 34px rgba(27,26,46,.13);}
+.split h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.4rem 0 .9rem;}
+.split p{color:var(--ink-soft);font-size:.96rem;margin:0 0 1rem;}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:.4rem;}
+.stat strong{display:block;font-size:1.6rem;color:var(--primary-dark);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+
+/* faq */
+.faq{border-top:1px solid var(--line);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;padding:1.05rem .2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;transition:color .2s;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .plus{
+  flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:#ebe7ff;
+  color:var(--primary-dark);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.95rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--primary);color:#fff;}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:18rem;}
+.faq-a p{margin:0 0 1.05rem;padding-right:1.5rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary) 60%,#7a63ff);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 22px 46px rgba(63,39,196,.28);
+}
+.cta-band h2{font-size:clamp(1.4rem,3vw,2.1rem);margin:0 0 .8rem;color:#fff;}
+.cta-band p{margin:0 auto 1.6rem;max-width:36rem;opacity:.92;font-size:.98rem;}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;}
+.cta-band .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none;}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+
+/* footer */
+.site-footer{background:#1b1a2e;color:#c9c6dd;padding:2.8rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a8a4c4;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8f8bab;display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:.6rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  background:var(--primary);color:#fff;border:none;border-radius:50%;
+  width:2.9rem;height:2.9rem;font-size:1.1rem;box-shadow:0 10px 22px rgba(91,61,245,.35);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1b1a2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,26,46,.55);z-index:90;
+  display:flex;align-items:center;justify-content:center;padding:1.2rem;
+  opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:var(--card);border-radius:20px;max-width:26rem;width:100%;
+  padding:1.8rem 1.6rem;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem;}
+.modal p{margin:0 0 1.2rem;color:var(--ink-soft);font-size:.92rem;}
+.modal .btn-primary{border:none;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(27,26,46,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1.4rem 1rem;}
+  .main-nav li{border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:none;}
+  .main-nav a{display:block;padding:.85rem 0;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .feature-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;width:auto;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.2rem 0 1.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span></span>插边短剧</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门短剧</a></li>
+        <li><a href="#feature">平台特色</a></li>
+        <li><a href="#insight">剧情解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">竖屏小剧场 · 精品内容库</span>
+        <h1 id="hero-title">插边短剧，把<em>小剧场</em>拍出大情绪</h1>
+        <p>插边短剧专注竖屏小剧场内容，用三到十分钟讲完一个完整故事。从都市情感到悬疑反转，每部短剧都配有剧情解析与看点标注，帮你在碎片时间高效挑选下一部想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热门短剧</a>
+          <a class="btn btn-ghost" href="#insight">了解剧情解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="插边短剧拍摄现场，摄影机正在记录竖屏小剧场画面">
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Hot Picks</div>
+        <h2 id="hot-title">热门插边短剧一览</h2>
+        <p>按类型筛选或直接搜索剧名，快速找到符合当下心境的竖屏小剧场。点击爱心可以收藏喜欢的短剧，收藏数会实时更新。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="短剧类型筛选">
+        <button class="chip active" data-type="all">全部</button>
+        <button class="chip" data-type="都市情感">都市情感</button>
+        <button class="chip" data-type="悬疑反转">悬疑反转</button>
+        <button class="chip" data-type="职场成长">职场成长</button>
+        <button class="chip" data-type="古装轻喜">古装轻喜</button>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索短剧</label>
+          <input id="searchInput" type="text" placeholder="搜索剧名或关键词" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-type="都市情感" data-title="第三次遇见你 插边短剧 都市情感">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=700&q=80" alt="都市情感类插边短剧《第三次遇见你》的街角取景画面">
+            <span class="badge">都市情感</span>
+          </div>
+          <div class="card-body">
+            <h3>第三次遇见你</h3>
+            <p>一对错过彼此六年的旧同学，在同一场婚礼上重逢，三集之内完成从陌生到沉默的完整情绪弧线。</p>
+            <div class="card-meta">
+              <span>2026 · 12集</span>
+              <button class="like-btn" data-count="128" aria-pressed="false">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑反转" data-title="深夜第七码 插边短剧 悬疑反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="悬疑反转类插边短剧《深夜第七码》的夜灯与走廊氛围">
+            <span class="badge">悬疑反转</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜第七码</h3>
+            <p>快递员连续七天收到同一个收件人不存在的包裹，最后一集的开放式反转成为短剧圈的讨论热点。</p>
+            <div class="card-meta">
+              <span>2026 · 8集</span>
+              <button class="like-btn" data-count="246" aria-pressed="false">♡ <b>246</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="职场成长" data-title="升职前夜 插边短剧 职场成长">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80" alt="职场成长类插边短剧《升职前夜》的办公室会议场景">
+            <span class="badge">职场成长</span>
+          </div>
+          <div class="card-body">
+            <h3>升职前夜</h3>
+            <p>一份被误发的邮件，让三位候选人在一夜间重新审视自己的职场底线，节奏紧凑却不失温度。</p>
+            <div class="card-meta">
+              <span>2026 · 10集</span>
+              <button class="like-btn" data-count="173" aria-pressed="false">♡ <b>173</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="古装轻喜" data-title="掌柜今天也在打烊 插边短剧 古装轻喜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="古装轻喜类插边短剧《掌柜今天也在打烊》的茶馆灯笼与屋檐">
+            <span class="badge">古装轻喜</span>
+          </div>
+          <div class="card-body">
+            <h3>掌柜今天也在打烊</h3>
+            <p>一家只在天黑后开门的小茶馆，掌柜用一句话解决客人烦恼，轻喜外壳下是细腻的人情观察。</p>
+            <div class="card-meta">
+              <span>2026 · 15集</span>
+              <button class="like-btn" data-count="95" aria-pressed="false">♡ <b>95</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="都市情感" data-title="阳台的信号灯 插边短剧 都市情感">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=80" alt="都市情感类插边短剧《阳台的信号灯》的夜晚阳台灯光">
+            <span class="badge">都市情感</span>
+          </div>
+          <div class="card-body">
+            <h3>阳台的信号灯</h3>
+            <p>两户对面阳台的人始终没有见过面，却用一盏灯约定彼此的下班时间，慢节奏的温柔小剧场。</p>
+            <div class="card-meta">
+              <span>2026 · 9集</span>
+              <button class="like-btn" data-count="204" aria-pressed="false">♡ <b>204</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑反转" data-title="第八块拼图 插边短剧 悬疑反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="悬疑反转类插边短剧《第八块拼图》的玄关与光影特写">
+            <span class="badge">悬疑反转</span>
+          </div>
+          <div class="card-body">
+            <h3>第八块拼图</h3>
+            <p>一副七块就完整的拼图多出一块，主角开始怀疑自己记错的究竟是哪一段记忆。</p>
+            <div class="card-meta">
+              <span>2026 · 7集</span>
+              <button class="like-btn" data-count="311" aria-pressed="false">♡ <b>311</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">Why Us</div>
+        <h2 id="feature-title">插边短剧的三个坚持</h2>
+        <p>我们相信竖屏小剧场不是时长的压缩，而是叙事密度的重新分配。以下三点贯穿每一部插边短剧。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">1</div>
+          <h3>三分钟一个钩子</h3>
+          <p>每集开头三分钟必须给出情绪钩子，不做无谓铺垫。观众在地铁、排队、睡前都能看完一集并获得完整感受。</p>
+        </div>
+        <div class="feature">
+          <div class="num">2</div>
+          <h3>剧情解析同步上线</h3>
+          <p>每部插边短剧上线当日，配套的剧情解析与人物关系梳理同步发布，帮助观众捕捉被快节奏藏起来的细节。</p>
+        </div>
+        <div class="feature">
+          <div class="num">3</div>
+          <h3>竖屏构图专门设计</h3>
+          <p>所有画面按竖屏小剧场的比例重新调度机位，人物关系在纵向空间里展开，避免横屏裁切带来的信息丢失。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container split">
+      <div>
+        <div class="kicker">Insight</div>
+        <h2 id="insight-title">为什么插边短剧值得被认真解析</h2>
+        <p>短剧时长短，不代表信息量小。插边短剧在每一集里塞进了大量环境线索：一次停顿、一个反打镜头、一句看似无关的台词，都在为后续反转埋伏笔。把这些线索抽出来讲清楚，正是我们希望提供的价值。</p>
+        <p>我们组建了专门的解析小组，按类型拆解叙事结构，标注伏笔位置和情绪节点。读者既可以先看解析再决定是否追剧，也可以剧后回看，补上快节奏里错过的细节。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>26部</strong><span>年度重点解析</span></div>
+          <div class="stat"><strong>4类</strong><span>内容类型覆盖</span></div>
+          <div class="stat"><strong>9.7万</strong><span>读者收藏记录</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517971129774-8a2b38fa128e?auto=format&fit=crop&w=900&q=80" alt="解析小组在讨论插边短剧分镜脚本与剧情走向">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">关于插边短剧的常见问题</h2>
+        <p>点击问题查看答案，帮助你更快了解我们的内容结构与更新节奏。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">插边短剧和普通短剧有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>插边短剧更强调竖屏小剧场里的叙事完整性：单集时长短，但人物动机、情绪转折和结尾钩子必须在有限时间内闭环，同时配同步上线的剧情解析，方便观众复看细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多久更新一次新剧？<span class="plus">+</span></button>
+          <div class="faq-a"><p>每月固定上线三到四部新剧，题材轮换覆盖都市情感、悬疑反转、职场成长与古装轻喜。热门剧目会有追加剧集与解析更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解析文章会剧透吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>解析分为无剧透推荐版和完整拆解版，前者只提示情绪类型与观看节奏，后者包含关键反转说明。阅读前会有明确标识，可自行选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的短剧作品？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点击页面下方的「提交作品」入口填写基本信息即可。我们会在五个工作日内回复初审结果，通过的作品将进入排期并同步安排解析内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="join-title">把你的竖屏小剧场，放进插边短剧</h2>
+        <p>无论你是独立创作者还是小型团队，只要作品符合短小精悍的气质，都欢迎提交。我们提供排期建议、构图审看与解析配套，让好故事被更多人看见。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn">提交作品</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>插边短剧</h4>
+        <p>专注竖屏小剧场的内容平台，提供热门短剧推荐、剧情解析与创作者投稿服务，让碎片时间也能装下一个完整故事。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#hot">热门插边短剧</a></li>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#insight">剧情解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li>合作邮箱：hello@chabianduanju.cn</li>
+          <li>投稿时间：工作日 10:00–18:00</li>
+          <li>解析排期：每周二与周五更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 插边短剧 · 竖屏小剧场内容平台</span>
+      <span>关键词：插边短剧 · 竖屏小剧场 · 短剧剧情解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">作品投稿入口</h3>
+    <p>请将作品名称、集数与类型发送至 hello@chabianduanju.cn，我们会在五个工作日内完成初审并回复。</p>
+    <button class="btn btn-primary" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"插边短剧",
+  "url":"https://www.chabianduanju.cn/",
+  "inLanguage":"zh-CN",
+  "description":"插边短剧是专注竖屏小剧场的内容平台，提供热门短剧推荐、剧情解析与作品投稿入口。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"插边短剧",
+    "foundingDate":"2026"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 类型筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cardGrid = document.getElementById('cardGrid');
+  var emptyTip = null;
+  var currentType = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentType === 'all' || card.getAttribute('data-type') === currentType;
+      var kw = currentKeyword.trim();
+      var text = (card.getAttribute('data-title') + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw.toLowerCase()) !== -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.remove();
+    if(visible === 0){
+      emptyTip = document.createElement('div');
+      emptyTip.className = 'empty-tip';
+      emptyTip.textContent = '没有找到匹配的插边短剧，换一个关键词试试，或清空条件查看全部内容。';
+      cardGrid.appendChild(emptyTip);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = searchInput.value;
+    applyFilter();
+    showToast(currentKeyword ? '已按“' + currentKeyword + '”筛选短剧' : '已显示全部插边短剧');
+  });
+
+  searchInput.addEventListener('input', function(){
+    currentKeyword = searchInput.value;
+    applyFilter();
+  });
+
+  /* 点赞收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('b');
+      if(liked){
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML = '♥ <b>' + (base + 1) + '</b>';
+        showToast('已收藏这部插边短剧');
+      } else {
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML = '♡ <b>' + base + '</b>';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
