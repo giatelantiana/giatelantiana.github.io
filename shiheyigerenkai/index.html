@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>适合一个人开的洗鞋店_单人多效洗护_小成本创业</title>
+<meta name="description" content="适合一个人开的洗鞋店，单人多效、小成本起步的社区洗护门店方案，含设备配置、选址要点、日订单流程与真实营收测算。">
+<meta name="keywords" content="适合一个人开的洗鞋店,单人多效洗护,小成本创业">
+<meta property="og:title" content="适合一个人开的洗鞋店_单人多效洗护_小成本创业">
+<meta property="og:description" content="适合一个人开的洗鞋店，单人多效、小成本起步的社区洗护门店方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#14636b;
+  --brand-2:#1f8a8c;
+  --brand-3:#8fd0c9;
+  --ink:#14313a;
+  --ink-2:#3d5964;
+  --line:#dbe6e8;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --accent:#e07a3f;
+  --shadow:0 10px 30px rgba(20,49,58,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:200}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:120;background:rgba(244,248,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand)}
+.logo span{color:var(--accent)}
+.nav-toggle{display:inline-flex;flex-direction:column;gap:5px;background:none;border:1px solid var(--line);border-radius:10px;padding:.5rem .6rem;cursor:pointer}
+.nav-toggle i{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav{display:none;position:absolute;left:1rem;right:1rem;top:100%;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:.6rem}
+.nav.open{display:block;animation:drop .22s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.nav a{display:block;padding:.7rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-2)}
+.nav a:hover,.nav a:focus-visible{background:var(--bg);color:var(--brand);outline:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2rem,6vw,4rem) 0}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 80% at 85% 10%,rgba(143,208,201,.45),transparent 65%),
+  radial-gradient(50% 60% at 5% 90%,rgba(31,138,140,.18),transparent 70%);
+  z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+.hero-eyebrow{display:inline-block;background:var(--brand);color:#fff;border-radius:999px;padding:.28rem .85rem;font-size:.8rem;letter-spacing:.06em}
+.hero h1 margin-top{
+}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.75rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(20,99,107,.25)}
+.btn-primary:hover{background:#0f5259;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat small{color:var(--ink-2);font-size:.8rem}
+
+/* Section base */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head .tag{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.section-alt{background:linear-gradient(180deg,#ffffff, #eef5f5)}
+
+/* Grids */
+.grid-3{display:grid;grid-template-columns:1fr;gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:0 2px 10px rgba(20,49,58,.04);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:0}
+.card .num{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border-radius:10px;background:var(--bg);color:var(--brand);font-weight:800;margin-bottom:.7rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.pkg-grid{display:grid;grid-template-columns:1fr;gap:1.1rem}
+.pkg{display:flex;flex-direction:column;gap:.6rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .22s,box-shadow .22s}
+.pkg:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.pkg.hidden{display:none}
+.pkg-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.pkg-name{font-weight:700;color:var(--ink)}
+.price{color:var(--accent);font-weight:800}
+.pkg ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem}
+.pkg ul li{margin-bottom:.25rem}
+.pkg-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.badge{font-size:.75rem;background:var(--bg);color:var(--brand-2);border-radius:999px;padding:.2rem .7rem;border:1px solid var(--line)}
+.pkg-actions{display:flex;gap:.6rem;margin-top:.4rem}
+.icon-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{color:var(--accent);border-color:var(--accent)}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.6rem}
+.timeline li::before{content:"";position:absolute;left:8px;top:.5rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0}
+.timeline .time{display:inline-block;font-size:.8rem;color:var(--brand);font-weight:700;margin-bottom:.2rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);text-align:left;cursor:pointer}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Comment */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{width:42px;height:42px;border-radius:50%;flex:0 0 42px;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+.comment b{font-size:.92rem}
+.comment p{font-size:.9rem;color:var(--ink-2);margin:.15rem 0 0}
+.comment .meta{font-size:.76rem;color:#8ba0a8}
+.comment-extra{display:none;margin-top:.6rem}
+.comment.show .comment-extra{display:block}
+.link-btn{background:none;border:none;color:var(--brand-2);cursor:pointer;font-size:.82rem;padding:0}
+.link-btn:hover{text-decoration:underline}
+
+/* Footer */
+.site-footer{background:#12333b;color:#cfe4e4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#cfe4e4;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9db9bf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & backtop */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:#0f5259}
+
+/* Media queries */
+@media (min-width:640px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:768px){
+  .nav{display:block;position:static;background:none;border:none;box-shadow:none;padding:0}
+  .nav ul{flex-direction:row;align-items:center;gap:.3rem}
+  .nav a{padding:.5rem .8rem}
+  .nav-toggle{display:none}
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .pkg-grid{grid-template-columns:repeat(3,1fr)}
+  .section{padding:4.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"适合一个人开的洗鞋店",
+  "description":"单人多效、小成本起步的社区洗护门店方案，围绕适合一个人开的洗鞋店提供设备清单、选址要点与运营测算。",
+  "url":"https://example.com/",
+  "areaServed":"中国大陆",
+  "offers":{
+    "@type":"Offer",
+    "category":"洗鞋店创业方案",
+    "priceCurrency":"CNY",
+    "price":"39800"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">适合一个人开的洗鞋店<span>·</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">为什么适合</a></li>
+        <li><a href="#plans">服务方案</a></li>
+        <li><a href="#day">一天流程</a></li>
+        <li><a href="#cost">成本测算</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">真实反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">单人可运营 · 社区洗护</span>
+        <h1>适合一个人开的洗鞋店</h1>
+        <p class="hero-lead">不必招人、不必做大店。一台清洗设备、一套标准流程、一间十五平米的社区门店，就能把明码标价的洗护生意稳稳跑起来。我们把适合一个人开的洗鞋店拆成可执行的细节：设备怎么配、地址怎么挑、每天做什么、多久回本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看服务方案</a>
+          <a class="btn btn-ghost" href="#cost">测算启动成本</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>15㎡</b><small>建议门面面积</small></div>
+          <div class="stat"><b>3.9万</b><small>参考启动投入</small></div>
+          <div class="stat"><b>25双</b><small>单人日处理上限</small></div>
+          <div class="stat"><b>9个月</b><small>常见回本周期</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="单人洗鞋店内整洁的洗护操作台与鞋类摆放架" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Why One Person</span>
+        <h2>为什么洗鞋店特别适合一个人开</h2>
+        <p>洗护行业的用工密度天然低：接单、清洗、烘干、质检、交付都在小小的动线里完成。只要流程标准化，一个人既能保证质量，也能保证翻台效率，这正是一人洗鞋店的核心优势。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>动线短，一个人跑得完</h3>
+          <p>从取鞋口到清洗池、烘干柜、成品架，直线距离控制在四米以内，接单与操作可以交替进行，不需要专职前台。适合一个人开的洗鞋店，最怕的就是来回奔波，动线设计比设备数量更重要。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>订单可预约，错峰不慌</h3>
+          <p>鞋子洗护大部分可以预约取送，把早高峰和晚间高峰的订单分散到午后。单人洗鞋店只要把预约时段切细，一天二十五双的处理量完全能从容完成，不必加班到深夜。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>客单价稳，复购看得见</h3>
+          <p>运动鞋深度清洗、翻毛皮护理、鞋边除黄等项目价格透明，客户拿到干净鞋子后下一次还会来。洗护生意靠的是周边三公里的重复消费，而不是一次性的爆单。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>成本结构轻，抗风险强</h3>
+          <p>没有大额人工支出，租金集中在社区底商的小面积铺位。即使淡季订单下滑，固定成本也在可控范围内，这是小成本创业选择洗鞋店的现实理由。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>技术门槛可学习</h3>
+          <p>常见鞋材的清洗要点在两周密集实操后基本能掌握，难点在特殊材质的判断。把每双鞋的材质与处理方式记成卡片，新手也能稳定输出一致的服务质量。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>可扩展到上门取送</h3>
+          <p>门店跑顺之后，增加电动车取送服务，覆盖半径两公里的小区。取送订单不改变单人运营模式，只是把碎片时间利用起来，进一步提升单车次收益。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Service</span>
+        <h2>单人洗鞋店的服务方案与配置</h2>
+        <p>下面按客户需求分类，列出常见洗护项目及其适用场景，可点击筛选查看。所有价格均为参考区间，具体以门店公示为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip active" data-filter="all">全部方案</button>
+        <button class="chip" data-filter="clean">常规清洗</button>
+        <button class="chip" data-filter="care">深度护理</button>
+        <button class="chip" data-filter="device">设备配置</button>
+      </div>
+
+      <div class="pkg-grid" id="pkgGrid">
+        <article class="pkg" data-cat="clean">
+          <div class="pkg-top"><span class="pkg-name">运动鞋基础清洗</span><span class="price">¥28起</span></div>
+          <ul>
+            <li>刷洗鞋面、鞋垫、鞋底分离处理</li>
+            <li>40℃恒温烘干，不缩不变形</li>
+            <li>标准时长：单双约 12 分钟</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">高频</span><span class="badge">可预约</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="36">♥ <span>36</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="pkg" data-cat="care">
+          <div class="pkg-top"><span class="pkg-name">翻毛皮与麂皮护理</span><span class="price">¥68起</span></div>
+          <ul>
+            <li>专用清洗剂，避免水痕与硬化</li>
+            <li>柔软度恢复与绒毛梳理</li>
+            <li>附赠防污喷雾一次</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">高客单</span><span class="badge">需留店</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="21">♥ <span>21</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="pkg" data-cat="care">
+          <div class="pkg-top"><span class="pkg-name">鞋边除黄与氧化修复</span><span class="price">¥45起</span></div>
+          <ul>
+            <li>中底氧化处理，恢复本白色</li>
+            <li>局部补色后自然晾干</li>
+            <li>建议搭配基础清洗一起下单</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">爆款</span><span class="badge">需48小时</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="48">♥ <span>48</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="pkg" data-cat="clean">
+          <div class="pkg-top"><span class="pkg-name">白鞋组合快洗</span><span class="price">¥19.9起</span></div>
+          <ul>
+            <li>三双同行价，适合家庭日常</li>
+            <li>店内存放三日不限次加洗</li>
+            <li>取鞋时附赠鞋带整理</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">引流</span><span class="badge">当日晚取</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="63">♥ <span>63</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="pkg" data-cat="device">
+          <div class="pkg-top"><span class="pkg-name">一人店基础设备包</span><span class="price">¥1.6万</span></div>
+          <ul>
+            <li>商用洗鞋机一台 + 恒温烘干柜</li>
+            <li>手工操作台、刷具与洗剂套装</li>
+            <li>含取鞋口与成品货架</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">核心</span><span class="badge">一日产能25双</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="27">♥ <span>27</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="pkg" data-cat="device">
+          <div class="pkg-top"><span class="pkg-name">取送服务加装包</span><span class="price">¥2600</span></div>
+          <ul>
+            <li>电动车与保温取鞋箱</li>
+            <li>下单小程序与标签打印</li>
+            <li>两公里范围内上门取送</li>
+          </ul>
+          <div class="pkg-meta"><span class="badge">扩展</span><span class="badge">提升复购</span></div>
+          <div class="pkg-actions">
+            <button class="icon-btn like-btn" data-count="18">♥ <span>18</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="day">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Daily Rhythm</span>
+        <h2>一个人守店，一天是怎么过的</h2>
+        <p>把一天切成接单、清洗、烘干、质检四个窗口，中间穿插取送，节奏稳定就不会手忙脚乱。适合一个人开的洗鞋店，关键是把同一时段只做一件事。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="time">08:30 – 09:00</span>
+          <h3>开门与订单清点</h3>
+          <p>核对前一日的取鞋单，把待取、待洗、待烘的鞋子分区摆好，贴上标签。这个环节决定了一天的顺序，不要省。</p>
+        </li>
+        <li>
+          <span class="time">09:00 – 11:30</span>
+          <h3>集中清洗批次</h3>
+          <p>把预约到场的基础清洗订单集中处理，机器运行期间同步做手工预刷与鞋边处理，一台设备也能保持满负荷。</p>
+        </li>
+        <li>
+          <span class="time">11:30 – 14:00</span>
+          <h3>烘干与午间交付</h3>
+          <p>烘干柜运转时完成已完成鞋子的包装与通知，取鞋口开放。午休时段只做交付与接单，不再开新的清洗批次。</p>
+        </li>
+        <li>
+          <span class="time">14:00 – 17:00</span>
+          <h3>深度护理窗口</h3>
+          <p>翻毛皮、除黄等需要耐心手工的项目放在下午，光线稳定、客户较少，单人处理更专注，质量也更有保障。</p>
+        </li>
+        <li>
+          <span class="time">17:00 – 19:00</span>
+          <h3>取送与晚间高峰</h3>
+          <p>骑电动车完成周边小区的取送，回到店里接待下班客群。晚高峰以接单和收款为主，清洗留到次日。</p>
+        </li>
+        <li>
+          <span class="time">19:00 – 19:30</span>
+          <h3>收尾与次日排期</h3>
+          <p>清洁操作台、清点耗材、排列次日订单。收尾十五分钟，能省掉第二天早上的大量返工。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="cost">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Cost</span>
+        <h2>小成本创业的启动投入拆解</h2>
+        <p>以十五平米社区底商为例，投入分布在设备、装修、首批耗材与流动资金四块。下面的数字是参考区间，实际会随城市与铺位条件浮动。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>设备与工具</h3>
+          <p>商用洗鞋机、恒温烘干柜、操作台、刷具与洗剂首批采购，合计约 1.6 万元。设备是唯一值得多花预算的地方，它直接决定产能与质量稳定性。</p>
+        </article>
+        <article class="card">
+          <h3>门面与装修</h3>
+          <p>简装为主，做防水、上下水、照明与货架，控制在 1.2 万元以内。小面积铺位不必追求造型，明亮、干净、动线顺就是最好的门面。</p>
+        </article>
+        <article class="card">
+          <h3>租金与押金</h3>
+          <p>社区底商押一付三，常见落在 0.8 万至 1.2 万元。选址时优先看人口密度与取鞋便利性，别被短期低价引到人流量稀薄的巷口。</p>
+        </article>
+        <article class="card">
+          <h3>首批耗材与备用</h3>
+          <p>洗剂、去渍膏、防护喷雾、包装袋与标签纸预留 0.4 万元，另留三个月固定开销作流动资金，总额控制在 3.9 万元左右比较稳妥。</p>
+        </article>
+        <article class="card">
+          <h3>单月营收参考</h3>
+          <p>日均 18 单、客单 32 元，月营收约 1.7 万元；扣除租金、水电与耗材后，单人经营的净收入具备明显可持续性。</p>
+        </article>
+        <article class="card">
+          <h3>回本节奏</h3>
+          <p>在客流稳定、复购形成的前提下，常见 8 到 10 个月收回启动投入。把预约率做上去，比盲目增加设备更能加快回本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>围绕适合一个人开的洗鞋店，整理开店前最常被问到的六个问题，点击标题展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个人真的忙得过来吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>按标准流程，单双基础清洗约需十二分钟，其中大部分时间机器在运行，人可以同步处理其他订单。把预约时段分散后，日均二十到二十五双属于单人可控范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有经验能学会洗鞋技术吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>常规鞋材的清洗要点可在两周实操中掌握，难点是对特殊材质的判断。建议把每类材质的处理方式写成卡片贴在操作台侧面，照着做能减少失误。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门店面积最小可以多小？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>十到十五平米即可运行，关键是保证取鞋口、操作台、烘干柜与成品架四件套的直线动线。面积再小就会牺牲通道，导致单人操作效率下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">选址应该优先考虑什么？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>优先考虑三公里内的常住人口密度与取鞋便利性，其次看是否有上下水条件。小区出入口、菜市场旁与地铁口附近是常见的高复购位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旺季和淡季差别大吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>雨雪季与换季前是明显旺季，夏季白鞋清洗需求稳定。淡季可以用取送服务与组合套餐平滑订单，维持设备与人力的基本利用率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要办哪些证照？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>通常包括营业执照、门面租赁合同登记以及涉及排水的基本要求。具体以当地市场监管与城管部门的规定为准，开店前提前问清楚能少走弯路。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voices</span>
+        <h2>来自门店经营者的真实反馈</h2>
+        <p>三位不同城市的一人洗鞋店经营者，分享了他们在定位、设备与客流上的经验。</p>
+      </div>
+      <div class="comments">
+        <article class="comment">
+          <div class="avatar">林</div>
+          <div>
+            <b>林师傅 · 杭州社区店</b> <span class="meta">经营 14 个月</span>
+            <p>第一个月最难的其实是客户不敢把鞋交给我，后来把“先洗后付、不满意重洗”挂在店门口，第二周订单就上来了。</p>
+            <button class="link-btn expand-btn">展开更多</button>
+            <div class="comment-extra"><p>现在日均二十双出头，周末会多一些。一个人守店最大的体会是别贪多，把预约排开比什么都重要。</p></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar">周</div>
+          <div>
+            <b>周女士 · 成都社区店</b> <span class="meta">经营 8 个月</span>
+            <p>我选了菜市场旁边的位置，阿姨们洗完菜顺手就把鞋送来，客群稳定得出乎意料。</p>
+            <button class="link-btn expand-btn">展开更多</button>
+            <div class="comment-extra"><p>设备上别省，恒温烘干柜买对了以后，翻毛皮和运动鞋都能放心接，客单价比同行高出一截。</p></div>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar">陈</div>
+          <div>
+            <b>陈先生 · 南京临街店</b> <span class="meta">经营 20 个月</span>
+            <p>除了门店，我加了电动车取送，很多上班族直接线上下单，晚上回家鞋已经在门口了。</p>
+            <button class="link-btn expand-btn">展开更多</button>
+            <div class="comment-extra"><p>取送半径控制在两公里，路线熟了以后一趟能带七八双，效率比坐在店里等客高得多。</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>适合一个人开的洗鞋店</h3>
+        <p style="font-size:.9rem;line-height:1.7">围绕单人多效的社区洗护门店，提供设备配置、选址判断、日流程与成本测算的实用参考。小成本创业，从一间十五平米的小店开始。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#why">为什么适合</a></li>
+          <li><a href="#plans">服务方案</a></li>
+          <li><a href="#day">一天流程</a></li>
+          <li><a href="#cost">成本测算</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务项目</h3>
+        <ul>
+          <li><a href="#plans">运动鞋基础清洗</a></li>
+          <li><a href="#plans">翻毛皮护理</a></li>
+          <li><a href="#plans">鞋边除黄修复</a></li>
+          <li><a href="#plans">上门取送服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">经营者反馈</a></li>
+          <li><a href="#cost">启动成本参考</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 适合一个人开的洗鞋店 · 单人多效洗护方案</span>
+      <span>内容仅供参考，具体经营请以当地实际情况为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('mainnav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Filter */
+  var chips=document.querySelectorAll('.chip');
+  var pkgs=document.querySelectorAll('.pkg');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter;
+      pkgs.forEach(function(p){
+        p.classList.toggle('hidden',!(f==='all'||p.dataset.cat===f));
+      });
+    });
+  });
+
+  /* Like & save */
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},1800);
+  }
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--; btn.dataset.count=n; span.textContent=n;
+      }else{
+        btn.classList.add('liked');
+        n++; btn.dataset.count=n; span.textContent=n;
+        toast('已点赞，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Comments expand */
+  document.querySelectorAll('.expand-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.closest('.comment');
+      var show=c.classList.toggle('show');
+      b.textContent=show?'收起':'展开更多';
+    });
+  });
+
+  /* Back to top */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    backtop.classList.toggle('show',window.scrollY>420);
+  });
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
